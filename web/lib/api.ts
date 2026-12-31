@@ -1,4 +1,4 @@
-export const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8100";
+export const API = process.env.NEXT_PUBLIC_API_URL || "https://twyn-api.takealookatmy.cv";
 export const WS = process.env.NEXT_PUBLIC_WS_URL || API.replace(/^http/, "ws");
 
 export function token() {
